@@ -1,0 +1,15 @@
+# Logs
+organize_moves_*.log
+
+# macOS cruft
+.DS_Store
+
+# Editors
+*.swp
+.idea/
+.vscode/
+
+# OS X
+.DS_Store
+
+.env
